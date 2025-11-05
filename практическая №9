@@ -1,0 +1,35 @@
+# include<iostream>
+using namespace std;
+
+int main(){
+    setlocale(0,"");
+    int a;
+    int b;
+    int i;
+    cout<<"Выберете действие: (1)Ввести количество циклов, (0)Выйти"<<endl;
+    cin>>a;
+    if (a==1){
+        while(1>0){
+            cout<<"Введите количество циклов( от 1 до 15): ";
+            cin>>b;
+            if (b==0){
+                cout<<"Вы вышли ";
+                return 0;
+            }
+            else if (b>15){
+                cout<<"Выберете другое значение"<<endl;
+            }
+            while(b>i and b<=15){
+                if (b>0 or b<=15){
+                    cout<<"Круг "<<i+1<<endl;
+                    i++;
+                }
+            }
+        cout<<"Выберете действие: (1)Ввести количество циклов, (0)Выйти"<<endl;
+        cin>>b;
+        }
+    }
+    else if(a==0){
+        cout<<"Вы вышли";
+    }
+}
